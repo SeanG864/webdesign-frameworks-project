@@ -1,6 +1,65 @@
 @import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 @theme {
-  --color-link: #0b5c2a;
-  /* … */
+    /* Colours */
+
+    --color-paper: #FFFFFF;
+    --color-ink: #3C3C3C;
+    --color-ink-deep: #111111;
+
+    --color-green: #54d98c;
+    --color-lime: #d8f16b;
+    --color-pink: #f7c2dd;
+    --color-blue: #54acff;
+
+    --color-on-light: #16220e;
+    --color-on-dark: #f0eee3;
+
+    /* Font */
+    
+@layer base {
+    @font-face {
+        font-family: Proxima Nova;
+        font-weight: 400;
+        src: url(/fonts/proxima-nova/400-regular.woff) format("woff");
+    }
+    @font-face {
+        font-family: Proxima Nova;
+        font-weight: 500;
+        src: url(/fonts/proxima-nova/500-medium.woff) format("woff");
+    }
+}
+
+    /* Text size */
+    --size-
+
+    /* Spacing */
+    --space-1: 1rem;
+    --space-2: 2rem;
+    --space-3: 3rem;
+    --space-4: 4rem;
+    --space-5: 5rem;
+    --space-6: 6rem;
+    --space-7: 7rem;
+    --space-8: 8rem;
+    --space-9: 9rem;
+    --space-10: 10rem;
+    --space-11: 11rem;
+    --space-12: 12rem;
+    --space-13: 13rem;
+    --space-14: 14rem;
+    --space-15: 15rem;
+    --space-16: 16rem;
+    --space-17: 17rem;
+    --space-18: 18rem;
+    --space-19: 19rem;
+    --space-20: 20rem;
+    --space-21: 21rem;
+    --space-22: 22rem;
+    --space-23: 23rem;
+    --space-24: 24rem;
+    --space-25: 25rem;
 }
