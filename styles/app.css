@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-link: #0b5c2a;
+  /* … */
+}
