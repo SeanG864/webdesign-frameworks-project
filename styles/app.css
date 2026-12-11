@@ -18,6 +18,36 @@
     --color-on-light: #16220e;
     --color-on-dark: #f0eee3;
 
+     /* Spacing */
+    --spacing-1: 1rem;
+    --spacing-2: 2rem;
+    --spacing-3: 3rem;
+    --spacing-4: 4rem;
+    --spacing-5: 5rem;
+    --spacing-6: 6rem;
+    --spacing-7: 7rem;
+    --spacing-8: 8rem;
+    --spacing-9: 9rem;
+    --spacing-10: 10rem;
+    --spacing-11: 11rem;
+    --spacing-12: 12rem;
+    --spacing-13: 13rem;
+    --spacing-14: 14rem;
+    --spacing-15: 15rem;
+    --spacing-16: 16rem;
+    --spacing-17: 17rem;
+    --spacing-18: 18rem;
+    --spacing-19: 19rem;
+    --spacing-20: 20rem;
+    --spacing-21: 21rem;
+    --spacing-22: 22rem;
+    --spacing-23: 23rem;
+    --spacing-24: 24rem;
+    --spacing-25: 25rem;
+
+/* Text size */
+    --size-
+}
     /* Font */
     
 @layer base {
@@ -31,35 +61,7 @@
         font-weight: 500;
         src: url(/fonts/proxima-nova/500-medium.woff) format("woff");
     }
-}
 
-    /* Text size */
-    --size-
 
-    /* Spacing */
-    --space-1: 1rem;
-    --space-2: 2rem;
-    --space-3: 3rem;
-    --space-4: 4rem;
-    --space-5: 5rem;
-    --space-6: 6rem;
-    --space-7: 7rem;
-    --space-8: 8rem;
-    --space-9: 9rem;
-    --space-10: 10rem;
-    --space-11: 11rem;
-    --space-12: 12rem;
-    --space-13: 13rem;
-    --space-14: 14rem;
-    --space-15: 15rem;
-    --space-16: 16rem;
-    --space-17: 17rem;
-    --space-18: 18rem;
-    --space-19: 19rem;
-    --space-20: 20rem;
-    --space-21: 21rem;
-    --space-22: 22rem;
-    --space-23: 23rem;
-    --space-24: 24rem;
-    --space-25: 25rem;
+    
 }
