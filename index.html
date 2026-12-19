@@ -16,6 +16,7 @@
 <link rel="stylesheet" href="assets/app.css">
 </head>
 <body class="bg-paper text-text font-atkinson antialiased">
+
     <!-- w-full lets the contianer shrink smoothly if the website is opened on a screen smaller than 402px -->
     <div class="w-full max-w-[402px] sm:max-w-xl md:max-w-4xl mx-auto px-5 sm:px-8 py-6 md:py-10 flex flex-col gap-12 md:gap-20">
 
@@ -26,6 +27,7 @@
 
             <div class="w-40 sm:w-64 md:w-96 h-7 md:h-9 bg-componentBackground rounded-full"></div>
 
+            <!-- I got ai to help me with the plus icon -->
             <button aria-label="Menu" class="p-1 text-text hover:opacity-70 transition">
                 <svg class="w-7 h-7 md:w-8 md:h-8" fill="currentColor" viewBox="0 0 640 640">
                     <path d="M352 128C352 110.3 337.7 96 320 96C302.3 96 288 110.3 288 128L288 288L128 288C110.3 288 96 302.3 96 320C96 337.7 110.3 352 128 352L288 352L288 512C288 529.7 302.3 544 320 544C337.7 544 352 529.7 352 512L352 352L512 352C529.7 352 544 337.7 544 320C544 302.3 529.7 288 512 288L352 288L352 128z"/>
@@ -40,17 +42,42 @@
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.<path d="M352 128C352 110.3 337.7 96 320 96C302.3 96 288 110.3 288 128L288 288L128 288C110.3 288 96 302.3 96 320C96 337.7 110.3 352 128 352L288 352L288 512C288 529.7 302.3 544 320 544C337.7 544 352 529.7 352 512L352 352L512 352C529.7 352 544 337.7 544 320C544 302.3 529.7 288 512 288L352 288L352 128z"/></svg>
         </div> -->
 
-        <!-- 2nd about us -->
-        <div class="w-96 left-[19px] top-[2725px] absolute inline-flex flex-col justify-start items-start gap-8">
-            <div class="self-stretch justify-start text-Text text-4xl font-medium font-['Lexend']">About Us</div>
-            <div class="self-stretch justify-start text-Text text-2xl font-normal font-['Inter'] leading-9">Bandcamp is an online record store and music community where passionate fans discover, connect with, and directly support the artists they love.<br/><br/>Bandcamp’s mission is to help spread the healing power of music by building a community where artists thrive through the direct support of their fans, and where fans gather to explore the amazing musical universe that their direct support helps create.</div>
-        </div>
 
         <!-- music for musicians -->
-        <div class="size-96 py-7 left-[25px] top-[324px] absolute bg-Secondary-page-colour rounded-[40px] shadow-[-66px_-46px_4px_0px_rgba(234,234,234,1.00)] inline-flex flex-col justify-start items-start gap-2.5">
+
+        <!-- I got ai to help me for the drop shadow -->
+        <div class="bg-page rounded-[40px] p-7 sm:p-10 md:p-12 shadow-[-24px_-20px_0px_0px_#EAEAEA] md:flex md:justify-between md:gap-8">
+            <div class="flex flex-col gap-6 md:max-w-lg">
+                <!-- tracking-tight pulls letters closer together -->
+                <h1 class="font-lexend font-light text-mHeading leading-tight tracking-tight text-text uppercase">
+                    MUSIC FOR MUSICIANS
+                </h1>
+
+                <!-- leading-snug makes it so there's less of a vertical gap between lines of text -->
+                <p class="font-lexend text-mMainText leading-snug text-text">
+                    Fans have paid artists
+                    <span class="text-statistics">$1.82 billion</span>
+                    using
+                    <span class="text-keywords">Bandcamp</span>
+                    and yesterday alone bought
+                    <span class="text-statistics">71,657</span>
+                    records
+                </p>
+            </div>
+        </div>
+
+        <!-- OLD -->
+        <!-- <div class="size-96 py-7 left-[25px] top-[324px] absolute bg-Secondary-page-colour rounded-[40px] shadow-[-66px_-46px_4px_0px_rgba(234,234,234,1.00)] inline-flex flex-col justify-start items-start gap-2.5">
             <div class="self-stretch px-3.5 py-3.5 flex flex-col justify-start items-start gap-12">
                 <div class="self-stretch justify-start text-5xl font-light font-['Lexend']">MUSIC FOR MUSICIANS<br></span><span class="text-2xl font-normal font-['Lexend']"> </span><span class="text-Statistics text-2xl font-normal font-['Lexend']"><br>Fans have paid artists $1.82 billion</span><span class="text-2xl font-normal font-['Lexend']"> </span><span class="text-2xl font-normal font-['Lexend']">using</span><span class="text-2xl font-normal font-['Lexend']"> </span><span class="text-Keywords text-2xl font-normal font-['Lexend']">Bandcamp</span><span class="text-2xl font-normal font-['Lexend']">, and yesterday alone bought</span><span class="text-2xl font-normal font-['Lexend']"> </span><span class="text-Statistics text-2xl font-normal font-['Lexend']">71,657</span><span class="text-2xl font-normal font-['Lexend']"> </span><span class="text-2xl font-normal font-['Lexend']">records.</span></div>
             </div>
+        </div> -->
+
+
+        <!-- 1st about us -->
+        <div class="w-80 h-[861px] left-[39px] top-[1132px] absolute inline-flex flex-col justify-start items-start gap-8">
+            <div class="self-stretch justify-start text-Text text-4xl font-medium font-['Lexend']">About us</div>
+            <div class="self-stretch justify-start text-Text text-2xl font-normal font-['Inter'] leading-9">Bandcamp is an online record store and music community where passionate fans discover, connect with, and directly support the artists they love.<br/><br/>Bandcamp’s mission is to help spread the healing power of music by building a community where artists thrive through the direct support of their fans, and where fans gather to explore the amazing musical universe that their direct support helps create.</div>
         </div>
 
         <!-- rectangle information components -->
@@ -73,10 +100,45 @@
 
         </div>
 
-        <!-- 1st about us -->
-        <div class="w-80 h-[861px] left-[39px] top-[1132px] absolute inline-flex flex-col justify-start items-start gap-8">
-            <div class="self-stretch justify-start text-Text text-4xl font-medium font-['Lexend']">About us</div>
+        <!-- 2nd about us -->
+        <div class="w-96 left-[19px] top-[2725px] absolute inline-flex flex-col justify-start items-start gap-8">
+            <div class="self-stretch justify-start text-Text text-4xl font-medium font-['Lexend']">About Us</div>
             <div class="self-stretch justify-start text-Text text-2xl font-normal font-['Inter'] leading-9">Bandcamp is an online record store and music community where passionate fans discover, connect with, and directly support the artists they love.<br/><br/>Bandcamp’s mission is to help spread the healing power of music by building a community where artists thrive through the direct support of their fans, and where fans gather to explore the amazing musical universe that their direct support helps create.</div>
+        </div>
+
+         <!-- Popular this month -->
+        <div class="w-[479px] left-[16px] top-[3563px] absolute inline-flex flex-col justify-start items-start gap-8">
+
+            <div class="self-stretch justify-start text-black text-4xl font-medium font-['Lexend']">Popular this month</div>
+            <div class="w-96 h-60 relative outline outline-2 outline-black">
+
+                <div class="w-56 h-60 left-[218px] top-0 absolute"></div>
+                <div class="w-56 h-60 left-0 top-0 absolute bg-zinc-100"></div>
+
+                <div class="w-52 left-[224px] top-[13px] absolute inline-flex flex-col justify-start items-start gap-7">
+                    <div class="self-stretch justify-start text-black text-lg font-normal font-['Lexend']">La Ola Nocturna by Jim Allen</div>
+                    <div class="self-stretch justify-start text-black text-xs font-normal font-['Inter'] leading-5">Shedding light on Spain’s 80’s underground, this compilation is 75 minutes of straight-up wonder.</div>
+                </div>
+
+                <div class="w-44 h-9 left-[230px] top-[178px] absolute">
+                    <div class="left-0 top-[10px] absolute justify-start text-black text-lg font-normal font-['Lexend']">$11.50</div>
+                    <div class="h-7 px-4 py-2.5 left-[77px] top-[6px] absolute bg-green-700 rounded-2xl inline-flex justify-center items-center gap-2.5">
+                        <div class="justify-start text-Secondary-page-colour text-sm font-normal font-['Open_Sans']">Add to cart</div>
+                    </div>
+                </div>
+
+                <div class="w-52 h-44 left-[6px] top-[10px] absolute">
+                    <img class="size-20 left-[62px] top-[94px] absolute rounded-[10px]" src="https://placehold.co/81x81" />
+                    <div class="w-52 left-0 top-0 absolute justify-start"><span class="text-black text-lg font-normal font-['Lexend']">Sold </span><span class="text-Statistics text-lg font-normal font-['Lexend']">40</span><span class="text-black text-lg font-normal font-['Lexend']"> times this week and added to over </span><span class="text-Statistics text-lg font-normal font-['Lexend']">60</span><span class="text-black text-lg font-normal font-['Lexend']"> playlists!</span></div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- FAQ's heading -->
+        <div class="w-96 h-64 left-0 top-0 absolute">
+            <div class="w-96 left-0 top-[143px] absolute justify-start text-Text text-base font-normal font-['Lexend']">Our site handles more than 1000 questions each year from various music lovers. Here are some frequently asked questions that we have to answer your problems</div>
+            <div class="w-96 left-0 top-[44px] absolute justify-start text-Text text-4xl font-medium font-['Lexend']">Frequently asked questions.</div>
         </div>
 
         <!-- FAQ'S -->
@@ -125,12 +187,6 @@
 
             </div>
 
-            <!-- FAQ's heading -->
-            <div class="w-96 h-64 left-0 top-0 absolute">
-                <div class="w-96 left-0 top-[143px] absolute justify-start text-Text text-base font-normal font-['Lexend']">Our site handles more than 1000 questions each year from various music lovers. Here are some frequently asked questions that we have to answer your problems</div>
-                <div class="w-96 left-0 top-[44px] absolute justify-start text-Text text-4xl font-medium font-['Lexend']">Frequently asked questions.</div>
-            </div>
-
         </div>
 
         <!-- Footer -->
@@ -149,34 +205,6 @@
             <div class="left-[108px] top-[56px] absolute justify-start text-black text-lg font-normal font-['Inter'] leading-7">Terms and Conditions</div>
         </div>
 
-        <!-- Popular this month -->
-        <div class="w-[479px] left-[16px] top-[3563px] absolute inline-flex flex-col justify-start items-start gap-8">
-
-            <div class="self-stretch justify-start text-black text-4xl font-medium font-['Lexend']">Popular this month</div>
-            <div class="w-96 h-60 relative outline outline-2 outline-black">
-
-                <div class="w-56 h-60 left-[218px] top-0 absolute"></div>
-                <div class="w-56 h-60 left-0 top-0 absolute bg-zinc-100"></div>
-
-                <div class="w-52 left-[224px] top-[13px] absolute inline-flex flex-col justify-start items-start gap-7">
-                    <div class="self-stretch justify-start text-black text-lg font-normal font-['Lexend']">La Ola Nocturna by Jim Allen</div>
-                    <div class="self-stretch justify-start text-black text-xs font-normal font-['Inter'] leading-5">Shedding light on Spain’s 80’s underground, this compilation is 75 minutes of straight-up wonder.</div>
-                </div>
-
-                <div class="w-44 h-9 left-[230px] top-[178px] absolute">
-                    <div class="left-0 top-[10px] absolute justify-start text-black text-lg font-normal font-['Lexend']">$11.50</div>
-                    <div class="h-7 px-4 py-2.5 left-[77px] top-[6px] absolute bg-green-700 rounded-2xl inline-flex justify-center items-center gap-2.5">
-                        <div class="justify-start text-Secondary-page-colour text-sm font-normal font-['Open_Sans']">Add to cart</div>
-                    </div>
-                </div>
-
-                <div class="w-52 h-44 left-[6px] top-[10px] absolute">
-                    <img class="size-20 left-[62px] top-[94px] absolute rounded-[10px]" src="https://placehold.co/81x81" />
-                    <div class="w-52 left-0 top-0 absolute justify-start"><span class="text-black text-lg font-normal font-['Lexend']">Sold </span><span class="text-Statistics text-lg font-normal font-['Lexend']">40</span><span class="text-black text-lg font-normal font-['Lexend']"> times this week and added to over </span><span class="text-Statistics text-lg font-normal font-['Lexend']">60</span><span class="text-black text-lg font-normal font-['Lexend']"> playlists!</span></div>
-                </div>
-
-            </div>
-        </div>
     </div>
 </body>
 </html>
