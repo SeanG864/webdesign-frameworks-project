@@ -1,67 +1,59 @@
 @import "tailwindcss";
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
 
 @theme {
     /* Colours */
 
-    --color-paper: #FFFFFF;
-    --color-ink: #3C3C3C;
-    --color-ink-deep: #111111;
-
-    --color-green: #54d98c;
-    --color-lime: #d8f16b;
-    --color-pink: #f7c2dd;
-    --color-blue: #54acff;
+    --color-page: #FFFFFF;
 
     --color-on-light: #16220e;
     --color-on-dark: #f0eee3;
 
+    --color-statistics: #87469C;
+    --color-keywords: #1575AF;
+    --color-text: #2C2C2C;
+    --color-primary: #1DC731;
+    --color-accent: #A0E4A8;
+    --color-componentBackground: #D9D9D9;
+
      /* Spacing */
-    --spacing-1: 1rem;
-    --spacing-2: 2rem;
-    --spacing-3: 3rem;
-    --spacing-4: 4rem;
-    --spacing-5: 5rem;
-    --spacing-6: 6rem;
-    --spacing-7: 7rem;
-    --spacing-8: 8rem;
-    --spacing-9: 9rem;
-    --spacing-10: 10rem;
-    --spacing-11: 11rem;
-    --spacing-12: 12rem;
-    --spacing-13: 13rem;
-    --spacing-14: 14rem;
-    --spacing-15: 15rem;
-    --spacing-16: 16rem;
-    --spacing-17: 17rem;
-    --spacing-18: 18rem;
-    --spacing-19: 19rem;
-    --spacing-20: 20rem;
-    --spacing-21: 21rem;
-    --spacing-22: 22rem;
-    --spacing-23: 23rem;
-    --spacing-24: 24rem;
-    --spacing-25: 25rem;
-
-/* Text size */
+    --spacing-1: 0.25rem;
+    --spacing-2: 0.5rem;
+    --spacing-3: 0.75rem;
+    --spacing-4: 1rem;
+    --spacing-5: 1.25rem;
+    --spacing-6: 1.5rem;
+    --spacing-7: 1.75rem;
+    --spacing-8: 2rem;
+    --spacing-9: 2.25rem;
+    --spacing-10: 2.5rem;
+    --spacing-11: 2.75rem;
+    --spacing-12: 3rem;
+    --spacing-13: 3.25rem;
+    --spacing-14: 3.5rem;
+    --spacing-15: 3.75rem;
+    --spacing-16: 4rem;
+    --spacing-17: 4.25rem;
+    --spacing-18: 4.5rem;
+    --spacing-19: 4.75rem;
+    --spacing-20: 5rem;
+    --spacing-21: 5.25rem;
+    --spacing-22: 5.5rem;
+    --spacing-23: 5.75rem;
+    --spacing-24: 6rem;
+    --spacing-25: 6.25rem;
     
-}
     /* Font */
-    
-@layer base {
-    @font-face {
-        font-family: Proxima Nova;
-        font-weight: 400;
-        src: url(/fonts/proxima-nova/400-regular.woff) format("woff");
-    }
-    @font-face {
-        font-family: Proxima Nova;
-        font-weight: 500;
-        src: url(/fonts/proxima-nova/500-medium.woff) format("woff");
-    }
 
+    --font-lexend: "Lexend", sans-serif;
+    --font-atkinson: "Atkinson Hyperlegible", sans-serif;
+    --font-opensans: "Open Sans", sans-serif;
 
-    
+    /* Text size */
+
+    --text-mHeading: 2.9375rem;
+    --text-mSubheading: 2.25rem;
+    --text-mMainText: 1.5rem;
+    --text-mfaq: 1.125rem;
+    --text-faqDescription: 0.9375rem;
+    --text-mfooter: 1.125rem;
 }
