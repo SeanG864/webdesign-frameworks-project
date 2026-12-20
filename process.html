@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bandcamp - Report</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/app.css">
+</head>
+<body class="bg-paper text-text font-atkinson antialiased min-h-screen flex flex-col">
+
+    <!-- Main Container -->
+    <div class="w-full max-w-[402px] sm:max-w-xl md:max-w-4xl mx-auto px-5 sm:px-8 py-6 md:py-10 flex flex-col gap-12 md:gap-20 flex-1">
+
+        <!-- Header (Kept identical to index.html) -->
+        <header class="flex items-center justify-between gap-4">
+            <a href="index.html" class="font-lexend text-4xl md:text-5xl font-normal tracking-light text-text">B</a>
+            <div class="w-40 sm:w-64 md:w-96 h-7 md:h-9 bg-componentBackground rounded-full"></div>
+            <button aria-label="Menu" class="p-1 text-text hover:opacity-70 transition">
+                <svg class="w-7 h-7 md:w-8 md:h-8" fill="currentColor" viewBox="0 0 640 640">
+                    <path d="M352 128C352 110.3 337.7 96 320 96C302.3 96 288 110.3 288 128L288 288L128 288C110.3 288 96 302.3 96 320C96 337.7 110.3 352 128 352L288 352L288 512C288 529.7 302.3 544 320 544C337.7 544 352 529.7 352 512L352 352L512 352C529.7 352 544 337.7 544 320C544 302.3 529.7 288 512 288L352 288L352 128z"/>
+                </svg>
+            </button>
+        </header>
+
+        <!-- Report Sections: Screenshot above each paragraph -->
+        <main class="flex flex-col gap-12 md:gap-16">
+
+            <!-- Report Block 1 (Copy & paste this <article> for as many screenshots as you need) -->
+            <article class="flex flex-col gap-6">
+                <p class="font-atkinson text-mMainText leading-relaxed text-text">
+                    Actual coding of my website didn’t start until the last few weeks of the module as I put too much time into the research and design process but here is my entire process.
+                </p>
+            </article>
+
+            <!-- Report Block 2 -->
+            <article class="flex flex-col gap-6">
+                <img 
+                    src="images/week_7.png" 
+                    alt="Description of your second screenshot" 
+                    class="w-full h-auto rounded-2xl border border-text object-contain"
+                />
+                <p class="font-atkinson text-mMainText leading-relaxed text-text">
+                    Week 7:
+I made a mood board to come up with ideas for a design for my website, keeping my user group in mind. After that I started making a mid fidelity layout of my homepage as well as choose colours. I had an inspiration to go off of for my project so I was able to make a high fidelity layout faster.
+                </p>
+            </article>
+
+            <!-- Report Block 3 -->
+            <article class="flex flex-col gap-6">
+                <img 
+                    src="images/week_8.png" 
+                    alt="Description of your second screenshot" 
+                    class="w-full h-auto rounded-2xl border border-text object-contain"
+                />
+                <p class="font-atkinson text-mMainText leading-relaxed text-text">
+                    Week 8:
+I kept developing my homepage design and tried including an image and white space in certain areas.
+                </p>
+            </article>
+
+            <!-- Report Block 4 -->
+            <article class="flex flex-col gap-6">
+                <img 
+                    src="images/week_9.png" 
+                    alt="Description of your second screenshot" 
+                    class="w-full h-auto rounded-2xl border border-text object-contain"
+                />
+                <p class="font-atkinson text-mMainText leading-relaxed text-text">
+                    Week 9:
+I ran my chosen colours through a colour contrast checker to see if they worked well for accessibility purposes. I was advised to remove colour temporarily to focus on the layout but I ended up just sticking with the minimal colours.
+                </p>
+            </article>
+
+            <!-- Report Block 5 -->
+            <article class="flex flex-col gap-6">
+                <img 
+                    src="images/week_10.png" 
+                    alt="Description of your second screenshot" 
+                    class="w-full h-auto rounded-2xl border border-text object-contain"
+                />
+                <p class="font-atkinson text-mMainText leading-relaxed text-text">
+                    Week 10:
+I created prototypes for my user flow which I didn’t end up getting to code due to time.
+                </p>
+            </article>
+
+            <!-- Report Block 6 -->
+            <article class="flex flex-col gap-6">
+                <p class="font-atkinson text-mMainText leading-relaxed text-text">
+                    Week 11:
+I performed simple testing with some of my colleagues to see if my design allowed my task to be completed easily.
+                </p>
+            </article>
+
+            <!-- Report Block 7 -->
+            <article class="flex flex-col gap-6">
+                <p class="font-atkinson text-mMainText leading-relaxed text-text">
+                    Week 12:
+I focused only on coding my homepage, how it works page and process page with a responsive and mobile first layout in mind. All of the variables used in my final figma prototypes were transferred into my code. I used ai to take the figma code and use it as a template to work on it myself in vscode as well as generate the structure for how_it_works.html and process.html. THERE IS NO WAY TO NAVIGATE BETWEEN THESE PAGES ON THE WEBSITE.
+                </p>
+            </article>
+
+        </main>
+
+    </div>
+
+    <!-- Footer (Kept identical to index.html, placed outside container so bg spans full width) -->
+    <footer class="w-full bg-componentBackground mt-16 py-8 px-6">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex flex-col md:flex-row items-center gap-4 md:gap-8 font-atkinson text-mFooter text-text">
+                <a href="">Privacy</a>
+                <a href="">Terms and Conditions</a>
+            </div>
+            <div class="flex items-center gap-5">
+                <!-- Social 1: Instagram -->
+                <a href="#" aria-label="Instagram" class="text-text hover:opacity-70 transition">
+                    <svg class="w-7 h-7 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M320.3 205C256.8 204.8 205.2 256.2 205 319.7C204.8 383.2 256.2 434.8 319.7 435C383.2 435.2 434.8 383.8 435 320.3C435.2 256.8 383.8 205.2 320.3 205zM319.7 245.4C360.9 245.2 394.4 278.5 394.6 319.7C394.8 360.9 361.5 394.4 320.3 394.6C279.1 394.8 245.6 361.5 245.4 320.3C245.2 279.1 278.5 245.6 319.7 245.4zM413.1 200.3C413.1 185.5 425.1 173.5 439.9 173.5C454.7 173.5 466.7 185.5 466.7 200.3C466.7 215.1 454.7 227.1 439.9 227.1C425.1 227.1 413.1 215.1 413.1 200.3zM542.8 227.5C541.1 191.6 532.9 159.8 506.6 133.6C480.4 107.4 448.6 99.2 412.7 97.4C375.7 95.3 264.8 95.3 227.8 97.4C192 99.1 160.2 107.3 133.9 133.5C107.6 159.7 99.5 191.5 97.7 227.4C95.6 264.4 95.6 375.3 97.7 412.3C99.4 448.2 107.6 480 133.9 506.2C160.2 532.4 191.9 540.6 227.8 542.4C264.8 544.5 375.7 544.5 412.7 542.4C448.6 540.7 480.4 532.5 506.6 506.2C532.8 480 541 448.2 542.8 412.3C544.9 375.3 544.9 264.5 542.8 227.5zM495 452C487.2 471.6 472.1 486.7 452.4 494.6C422.9 506.3 352.9 503.6 320.3 503.6C287.7 503.6 217.6 506.2 188.2 494.6C168.6 486.8 153.5 471.7 145.6 452C133.9 422.5 136.6 352.5 136.6 319.9C136.6 287.3 134 217.2 145.6 187.8C153.4 168.2 168.5 153.1 188.2 145.2C217.7 133.5 287.7 136.2 320.3 136.2C352.9 136.2 423 133.6 452.4 145.2C472 153 487.1 168.1 495 187.8C506.7 217.3 504 287.3 504 319.9C504 352.5 506.7 422.6 495 452z"/></svg>
+                </a>
+                <!-- Social 2: Facebook -->
+                <a href="#" aria-label="Facebook" class="text-text hover:opacity-70 transition">
+                    <svg class="w-7 h-7 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M576 320C576 178.6 461.4 64 320 64C178.6 64 64 178.6 64 320C64 440 146.7 540.8 258.2 568.5L258.2 398.2L205.4 398.2L205.4 320L258.2 320L258.2 286.3C258.2 199.2 297.6 158.8 383.2 158.8C399.4 158.8 427.4 162 438.9 165.2L438.9 236C432.9 235.4 422.4 235 409.3 235C367.3 235 351.1 250.9 351.1 292.2L351.1 320L434.7 320L420.3 398.2L351 398.2L351 574.1C477.8 558.8 576 450.9 576 320z"/></svg>
+                </a>
+                <!-- Social 3: X -->
+                <a href="#" aria-label="X" class="text-text hover:opacity-70 transition">
+                    <svg class="w-7 h-7 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M453.2 112L523.8 112L369.6 288.2L551 528L409 528L297.7 382.6L170.5 528L99.8 528L264.7 339.5L90.8 112L236.4 112L336.9 244.9L453.2 112zM428.4 485.8L467.5 485.8L215.1 152L173.1 152L428.4 485.8z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

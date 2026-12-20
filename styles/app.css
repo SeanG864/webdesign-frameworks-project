@@ -53,9 +53,9 @@
     --text-mHeading: 2.9375rem;
     --text-mSubheading: 2.25rem;
     --text-mMainText: 1.5rem;
-    --text-mfaq: 1.125rem;
+    --text-mFaq: 1.125rem;
     --text-faqDescription: 0.9375rem;
-    --text-mfooter: 1.125rem;
+    --text-mFooter: 1.125rem;
 }
 
 @layer components {
@@ -87,5 +87,10 @@
 
     .cart-btn {
         @apply bg-primary text-page font-opensans text-xs font-semibold px-3 py-1.5 rounded-full hover:opacity-90 transition;
+    }
+
+    /* faq's */
+    .faq-box {
+        @apply border border-text rounded-2xl px-6 py-5 flex items-center justify-between gap-4 hover:bg-componentBackground transition;
     }
 }

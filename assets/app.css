@@ -65,6 +65,7 @@
     --spacing-11: 2.75rem;
     --spacing-12: 3rem;
     --spacing-14: 3.5rem;
+    --spacing-16: 4rem;
     --spacing-20: 5rem;
     --spacing-24: 6rem;
     --font-lexend: "Lexend", sans-serif;
@@ -73,6 +74,9 @@
     --text-mHeading: 2.9375rem;
     --text-mSubheading: 2.25rem;
     --text-mMainText: 1.5rem;
+    --text-mFaq: 1.125rem;
+    --text-faqDescription: 0.9375rem;
+    --text-mFooter: 1.125rem;
   }
 }
 @layer base {
@@ -374,8 +378,32 @@
   .left-\[319px\] {
     left: 319px;
   }
+  .container {
+    width: 100%;
+    @media (width >= 40rem) {
+      max-width: 40rem;
+    }
+    @media (width >= 48rem) {
+      max-width: 48rem;
+    }
+    @media (width >= 64rem) {
+      max-width: 64rem;
+    }
+    @media (width >= 80rem) {
+      max-width: 80rem;
+    }
+    @media (width >= 96rem) {
+      max-width: 96rem;
+    }
+  }
   .mx-auto {
     margin-inline: auto;
+  }
+  .mt-16 {
+    margin-top: var(--spacing-16);
+  }
+  .block {
+    display: block;
   }
   .flex {
     display: flex;
@@ -416,6 +444,9 @@
   .h-3 {
     height: var(--spacing-3);
   }
+  .h-6 {
+    height: var(--spacing-6);
+  }
   .h-7 {
     height: var(--spacing-7);
   }
@@ -455,6 +486,15 @@
   .h-\[861px\] {
     height: 861px;
   }
+  .h-auto {
+    height: auto;
+  }
+  .min-h-screen {
+    min-height: 100vh;
+  }
+  .w-6 {
+    width: var(--spacing-6);
+  }
   .w-7 {
     width: var(--spacing-7);
   }
@@ -490,6 +530,9 @@
   }
   .w-full {
     width: 100%;
+  }
+  .max-w-4xl {
+    max-width: var(--container-4xl);
   }
   .max-w-\[402px\] {
     max-width: 402px;
@@ -591,6 +634,9 @@
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
+  .border-text {
+    border-color: var(--color-text);
+  }
   .bg-black {
     background-color: var(--color-black);
   }
@@ -634,6 +680,12 @@
     --tw-gradient-to: transparent;
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
+  .fill-current {
+    fill: currentcolor;
+  }
+  .object-contain {
+    object-fit: contain;
+  }
   .object-cover {
     object-fit: cover;
   }
@@ -654,6 +706,9 @@
   }
   .px-5 {
     padding-inline: var(--spacing-5);
+  }
+  .px-6 {
+    padding-inline: var(--spacing-6);
   }
   .px-8 {
     padding-inline: var(--spacing-8);
@@ -676,11 +731,17 @@
   .py-7 {
     padding-block: var(--spacing-7);
   }
+  .py-8 {
+    padding-block: var(--spacing-8);
+  }
   .pt-10 {
     padding-top: var(--spacing-10);
   }
   .pb-9 {
     padding-bottom: var(--spacing-9);
+  }
+  .text-left {
+    text-align: left;
   }
   .font-\[\'Inter\'\] {
     font-family: 'Inter';
@@ -724,6 +785,15 @@
   .text-xs {
     font-size: var(--text-xs);
     line-height: var(--tw-leading, var(--text-xs--line-height));
+  }
+  .text-faqDescription {
+    font-size: var(--text-faqDescription);
+  }
+  .text-mFaq {
+    font-size: var(--text-mFaq);
+  }
+  .text-mFooter {
+    font-size: var(--text-mFooter);
   }
   .text-mHeading {
     font-size: var(--text-mHeading);
@@ -913,6 +983,9 @@
     .md\:gap-12 {
       gap: var(--spacing-12);
     }
+    .md\:gap-16 {
+      gap: var(--spacing-16);
+    }
     .md\:gap-20 {
       gap: var(--spacing-20);
     }
@@ -1011,6 +1084,26 @@
     &:hover {
       @media (hover: hover) {
         opacity: 90%;
+      }
+    }
+  }
+  .faq-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-4);
+    border-radius: var(--radius-2xl);
+    border-style: var(--tw-border-style);
+    border-width: 1px;
+    border-color: var(--color-text);
+    padding-inline: var(--spacing-6);
+    padding-block: var(--spacing-5);
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+    &:hover {
+      @media (hover: hover) {
+        background-color: var(--color-componentBackground);
       }
     }
   }
