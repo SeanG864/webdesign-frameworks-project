@@ -57,3 +57,17 @@
     --text-faqDescription: 0.9375rem;
     --text-mfooter: 1.125rem;
 }
+
+@layer components {
+    .information-card {
+        @apply bg-page border border-text rounded-2xl p-6 flex items-center gap-6 md:flex-1;
+    }
+
+    .information-icon {
+        @apply font-lexend text-5xl font-medium text-text shrink-0 w-14 text-center;
+    }
+
+    .information-text {
+        @apply font-atkinson text-mMainText leading-snug text-text;
+    }
+}
