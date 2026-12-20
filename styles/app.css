@@ -59,6 +59,7 @@
 }
 
 @layer components {
+    /* information cards */
     .information-card {
         @apply bg-page border border-text rounded-2xl p-6 flex items-center gap-6 md:flex-1;
     }
@@ -69,5 +70,22 @@
 
     .information-text {
         @apply font-atkinson text-mMainText leading-snug text-text;
+    }
+
+    /* popular this month cards */
+    .popular-card {
+        @apply md:flex-1 border-2 border-text bg-page flex-row;
+    }
+
+    .popular-card-left {
+        @apply p-3 sm:p-4 w-1/2 bg-componentBackground flex flex-col justify-between gap-4;
+    }
+
+    .popular-card-right {
+        @apply p-3 sm:p-4 w-1/2 flex flex-col justify-between gap-4;
+    }
+
+    .cart-btn {
+        @apply bg-primary text-page font-opensans text-xs font-semibold px-3 py-1.5 rounded-full hover:opacity-90 transition;
     }
 }

@@ -169,8 +169,76 @@
 
 
 
-         <!-- Popular this month -->
-        <div class="w-[479px] left-[16px] top-[3563px] absolute inline-flex flex-col justify-start items-start gap-8">
+         
+        
+        
+        <div class="flex flex-col gap-6 md:gap-8">
+            <h2 class="font-lexend font-medium text-mSubheading text-text">
+                Popular This Month
+            </h2>
+
+            <div class="flex flex-col md:flex-row gap-6 md:gap-8">
+
+                <div class="popular-card w-full flex">
+                    <div class="popular-card-left">
+                        <p class="font-lexend text-sm sm:text-base leading-snug text-text">
+                            Sold <span class="text-statistics">40</span> times this week and added to over <span class="text-statistics">60</span> playlists!
+                        </p>
+                        <img src="images/la_ola_nocturna.jpg" alt="An album cover with two people wearing sunglasses" class="w-20 h-20 rounded-xl object-cover mx-auto">
+                    </div>
+                    <div class="popular-card-right">
+                        <div class="flex flex-col gap-2">
+                            <h3>
+                                La Ola Nocturna by Jim Allen
+                            </h3>
+                            <p>
+                                Shedding light on Spain’s 80’s underground, this compilatioon is 75 minutes of straight-up wonder.
+                            </p>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="font-lexend text-base text-text">$11.50</span>
+                            <button type="button" class="cart-btn">Add to cart</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- I only show the second card on a bigger layout so I hide it on mobile -->
+                <div class="popular-card hidden md:flex">
+                    <div class="popular-card-left">
+                        <p class="font-lexend text-sm sm:text-base leading-snug text-text">
+                            Sold <span class="text-statistics">40</span> times this week and added to over <span class="text-statistics">60</span> playlists!
+                        </p>
+                        <img src="images/la_ola_nocturna.jpg" alt="An album cover with two people wearing sunglasses" class="w-20 h-20 rounded-xl object-cover mx-auto">
+                    </div>
+                    <div class="popular-card-right">
+                        <div class="flex flex-col gap-2">
+                            <h3>
+                                La Ola Nocturna by Jim Allen
+                            </h3>
+                            <p>
+                                Shedding light on Spain’s 80’s underground, this compilatioon is 75 minutes of straight-up wonder.
+                            </p>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="font-lexend text-base text-text">$11.50</span>
+                            <button type="button" class="cart-btn">Add to cart</button>
+                        </div>
+                    </div>
+                    
+                </div>
+
+            </div>
+
+        </div>
+
+
+        
+        <!-- OLD -->
+        <!-- Popular this month -->
+        <!-- <div class="w-[479px] left-[16px] top-[3563px] absolute inline-flex flex-col justify-start items-start gap-8">
 
             <div class="self-stretch justify-start text-black text-4xl font-medium font-['Lexend']">Popular this month</div>
             <div class="w-96 h-60 relative outline outline-2 outline-black">
@@ -196,7 +264,7 @@
                 </div>
 
             </div>
-        </div>
+        </div> -->
 
         <!-- FAQ's heading -->
         <div class="w-96 h-64 left-0 top-0 absolute">

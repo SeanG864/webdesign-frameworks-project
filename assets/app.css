@@ -34,11 +34,13 @@
     --font-weight-light: 300;
     --font-weight-normal: 400;
     --font-weight-medium: 500;
+    --font-weight-semibold: 600;
     --font-weight-bold: 700;
     --tracking-tight: -0.025em;
     --leading-tight: 1.25;
     --leading-snug: 1.375;
     --leading-relaxed: 1.625;
+    --radius-xl: 0.75rem;
     --radius-2xl: 1rem;
     --default-transition-duration: 150ms;
     --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
@@ -48,6 +50,7 @@
     --color-statistics: #87469C;
     --color-keywords: #1575AF;
     --color-text: #2C2C2C;
+    --color-primary: #1DC731;
     --color-componentBackground: #D9D9D9;
     --spacing-1: 0.25rem;
     --spacing-2: 0.5rem;
@@ -66,6 +69,7 @@
     --spacing-24: 6rem;
     --font-lexend: "Lexend", sans-serif;
     --font-atkinson: "Atkinson Hyperlegible", sans-serif;
+    --font-opensans: "Open Sans", sans-serif;
     --text-mHeading: 2.9375rem;
     --text-mSubheading: 2.25rem;
     --text-mMainText: 1.5rem;
@@ -376,6 +380,9 @@
   .flex {
     display: flex;
   }
+  .hidden {
+    display: none;
+  }
   .inline-flex {
     display: inline-flex;
   }
@@ -421,6 +428,9 @@
   .h-12 {
     height: var(--spacing-12);
   }
+  .h-20 {
+    height: var(--spacing-20);
+  }
   .h-28 {
     height: calc(var(--spacing) * 28);
   }
@@ -447,6 +457,9 @@
   }
   .w-7 {
     width: var(--spacing-7);
+  }
+  .w-20 {
+    width: var(--spacing-20);
   }
   .w-28 {
     width: calc(var(--spacing) * 28);
@@ -571,6 +584,9 @@
   .rounded-full {
     border-radius: calc(infinity * 1px);
   }
+  .rounded-xl {
+    border-radius: var(--radius-xl);
+  }
   .border {
     border-style: var(--tw-border-style);
     border-width: 1px;
@@ -617,6 +633,9 @@
   .to-transparent {
     --tw-gradient-to: transparent;
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .object-cover {
+    object-fit: cover;
   }
   .p-1 {
     padding: var(--spacing-1);
@@ -843,6 +862,10 @@
     .sm\:px-8 {
       padding-inline: var(--spacing-8);
     }
+    .sm\:text-base {
+      font-size: var(--text-base);
+      line-height: var(--tw-leading, var(--text-base--line-height));
+    }
   }
   @media (width >= 48rem) {
     .md\:flex {
@@ -937,6 +960,59 @@
     --tw-leading: var(--leading-snug);
     line-height: var(--leading-snug);
     color: var(--color-text);
+  }
+  .popular-card {
+    flex-direction: row;
+    border-style: var(--tw-border-style);
+    border-width: 2px;
+    border-color: var(--color-text);
+    background-color: var(--color-page);
+    @media (width >= 48rem) {
+      flex: 1;
+    }
+  }
+  .popular-card-left {
+    display: flex;
+    width: calc(1 / 2 * 100%);
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--spacing-4);
+    background-color: var(--color-componentBackground);
+    padding: var(--spacing-3);
+    @media (width >= 40rem) {
+      padding: var(--spacing-4);
+    }
+  }
+  .popular-card-right {
+    display: flex;
+    width: calc(1 / 2 * 100%);
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--spacing-4);
+    padding: var(--spacing-3);
+    @media (width >= 40rem) {
+      padding: var(--spacing-4);
+    }
+  }
+  .cart-btn {
+    border-radius: calc(infinity * 1px);
+    background-color: var(--color-primary);
+    padding-inline: var(--spacing-3);
+    padding-block: calc(var(--spacing) * 1.5);
+    font-family: var(--font-opensans);
+    font-size: var(--text-xs);
+    line-height: var(--tw-leading, var(--text-xs--line-height));
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-page);
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+    &:hover {
+      @media (hover: hover) {
+        opacity: 90%;
+      }
+    }
   }
 }
 @property --tw-border-style {
